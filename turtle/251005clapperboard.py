@@ -1,0 +1,21 @@
+from turtle import *
+
+forward(300)
+left(90)
+forward(150)
+left(90)
+forward(300)
+left(90)
+forward(150)
+left(180)
+forward(150)
+right(90-26.5)
+forward(336)
+left(90)
+forward(20)
+left(90)
+forward(336)
+left(90)
+forward(20)
+
+Screen().exitonclick()
